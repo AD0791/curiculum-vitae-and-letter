@@ -118,3 +118,21 @@ APA presque ligne pour ligne.
 3.  Copier le courriel de `emails.md`, objet `DP/CGI1210/2026- Alexandro Disla`, joindre le PDF
     unique.
 4.  Envoyer **dès que possible, au plus tard le lundi 26 octobre 2026**.
+
+## Suivi
+
+| Date | Étape |
+|---|---|
+| 24 octobre 2026 | Dossier préparé (CV, lettre, attestation C.T.P.E.A) |
+| décembre 2026 | Convocation de Concern (Stenlove DORCENAT, RH) : profil retenu, **test technique le jeudi 10 décembre 2026 à 8 h 30**, 28 rue Métellus, Pétion-Ville |
+| au plus tard le 9 décembre 2026 | **Participation confirmée par courriel** (il l'a envoyée lui-même) |
+
+La convocation impose d'arriver entre 8 h 00 et 8 h 15 avec la **carte d'identification
+nationale**, l'**ordinateur portable** (obligatoire : sans lui, pas de test) et le formulaire joint
+dûment complété, c'est-à-dire l'exemplaire signé du Code de conduite. Concern a envoyé avec la
+convocation son Code de conduite (avril 2021) et sa politique anti-fraude (janvier 2024).
+
+La préparation du test est dans `interviewprep/concern_gestion_information/`. Le README de ce
+dossier en donne l'ordre de lecture, et la fiche `07_fiche_jour_j.md` les vérifications de
+l'ordinateur et les garde-fous. Les garde-fous de la section « Ce qui ne doit PAS être affirmé »
+ci-dessus restent valables pendant le test.
