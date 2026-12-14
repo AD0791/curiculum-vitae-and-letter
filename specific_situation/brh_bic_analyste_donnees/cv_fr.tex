@@ -1,0 +1,86 @@
+\documentclass[10pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.86]{geometry}
+\usepackage{helvet}
+
+\name{Alexandro}{Disla}
+\title{Analyste de Données | SQL, Python, R}
+\address{Rue Saint-Louis Jeanty \#14, Route de Frère}{Port-au-Prince, Haïti}{}
+\phone[mobile]{(+509) 4148-3700}
+\phone[fixed]{(+509) 4630-7530}
+\email{alexandrodisla@hotmail.com}
+\extrainfo{GitHub : \url{https://github.com/AD0791}}
+
+\begin{document}
+\makecvtitle
+
+\section{Profil Professionnel}
+\cvitem{}{Analyste de données avec \textbf{plus de dix ans de pratique}, dont près de huit ans dans l'administration publique, à l'unité statistique et modélisation du Ministère de la Planification. Mon travail actuel consiste à recevoir des fichiers produits par plusieurs institutions, à les contrôler, à les charger en base sans doublon, à signaler les anomalies à ceux qui peuvent les corriger, puis à en tirer des rapports de gestion. Je programme moi-même les outils de cette chaîne en \textbf{Python} et \textbf{SQL}, et j'analyse sous \textbf{R}, Excel et Power BI. Plusieurs années sur des données de santé VIH m'ont donné l'habitude d'appliquer des règles strictes de confidentialité. Formation en économie et statistique appliquées.}
+
+\section{Compétences Clés}
+\cvitem{}{
+\begin{itemize}
+    \item \textbf{Réception et chargement de fichiers :} contrôle du format et du contenu avant chargement, rapport de contrôle, rejet motivé, mise à jour sans doublon, suivi des fichiers manquants ou reçus deux fois.
+    \item \textbf{Qualité des données :} analyse de cohérence, détection des incohérences en base, remontée jusqu'à la source, documentation des anomalies et suivi des corrections jusqu'à clôture.
+    \item \textbf{Bases de données et requêtes :} SQL sur MySQL et PostgreSQL ; conception de schémas, contraintes d'unicité, migrations, optimisation de requêtes, sauvegardes.
+    \item \textbf{Rapports et tableaux de bord :} rapports périodiques automatisés, Excel avancé, \textbf{Power BI}, \textbf{Tableau}, Looker Studio, Quarto.
+    \item \textbf{Protection des données :} contrôle d'accès par rôle, traçabilité des opérations, séparation des données réelles et des données de test.
+    \item \textbf{Support et formation :} assistance aux équipes qui transmettent les données, guides d'utilisation, séances de formation.
+\end{itemize}}
+
+\section{Expérience en Gestion et Analyse de Données}
+
+\cventry{Oct 2026 -- Présent}{M\&E Officer --- données et outils informatiques}{Catholic Medical Mission Board (CMMB)}{Port-au-Prince}{}{
+\begin{itemize}
+    \item \textbf{Chargement contrôlé de fichiers :} développement de l'application de suivi des données de laboratoire du réseau, en production (FastAPI, MySQL, Next.js). Les classeurs Excel des laboratoires de référence sont téléversés, analysés, puis appliqués après lecture d'un rapport de contrôle ; un fichier renvoyé deux fois ne crée aucun doublon. Les échantillons sans résultat après 15 jours sont signalés.
+    \item \textbf{Détection d'anomalies :} relevé documenté des erreurs de formules communes à 24 classeurs de suivi ; catalogue de codes d'anomalie, chacun avec son explication et l'action à mener, dans l'outil qui prépare les fichiers d'import mensuels de la plateforme LogAlto. Le même outil repère les mois absents, incomplets ou importés plusieurs fois.
+    \item \textbf{Cohérence entre systèmes :} rapprochement des chiffres déclarés sur MESI, la plateforme du Ministère de la Santé, avec iSantéPlus et les registres papier ; visites d'assistance technique dans sept établissements (novembre et décembre 2026), chacune suivie d'un rapport avec responsables et échéances.
+    \item \textbf{Automatisation et rapports :} extraction des rapports MESI en Python (Playwright, pandas) avec contrôle des totaux ; calcul d'un indicateur semestriel destiné à DATIM ; application de revue mensuelle de performance qui produit les graphiques et la présentation PowerPoint, construite et en attente de déploiement.
+    \item \textbf{Support aux utilisateurs :} guides d'utilisation et appui aux équipes statistiques des établissements.
+\end{itemize}}
+
+\cventry{Jan 2026 -- Mars 2026}{Analyste de Données \& Consultant MEAL}{Anseye Pou Ayiti (APA)}{Haïti}{}{
+\begin{itemize}
+    \item Back-office de suivi-évaluation en production (PHP/MySQL, 31 tables) : soumissions reçues automatiquement et intégrées en base, clé d'identification unique, \textbf{recherche de doublons}, audit des enregistrements orphelins, sauvegarde complète et export Excel.
+    \item Formation des agents de collecte aux outils et aux contrôles de qualité.
+\end{itemize}}
+
+\cventry{Oct 2023 -- Jan 2026}{Consultant MEAL \& Analyste de Données}{HANWASH}{Haïti / Télétravail}{}{Administration de la base mWater, résolution des anomalies de collecte, tableaux de bord automatisés (mWater, \textbf{Power BI}) connectés aux API ; guides techniques et formation des équipes à leur usage autonome.}
+
+\cventry{Oct 2021 -- Août 2024}{Officier de Suivi \& Évaluation}{Impact Youth Project, Caris Foundation International}{Haïti}{}{
+\begin{itemize}
+    \item Protocoles d'évaluation de la qualité des données (DQA) sur des bases MySQL intégrées : chiffres rapportés remontés jusqu'aux registres sources, corrections suivies jusqu'à clôture.
+    \item Rapports automatisés en Python et SQL, réduisant de 40 \% le temps de traitement manuel ; tableaux de bord Power BI et Quarto.
+    \item Consolidation des remontées de plusieurs cliniques dans les délais du bailleur, sous les exigences de confidentialité des données VIH.
+\end{itemize}}
+
+\cventry{Nov 2015 -- Août 2023}{Économiste --- Direction de Planification Économique et Sociale (DPES)}{Ministère de la Planification et de la Coopération Externe (MPCE)}{Port-au-Prince}{}{
+\begin{itemize}
+    \item Unité statistique et modélisation : participation à la construction du <<~Modèle de Planification du Développement~>>, outil de prévision, de simulation et d'analyse d'impact des politiques publiques.
+    \item Suivi des indicateurs macroéconomiques et réunions de cadrage avec le Ministère de l'Économie et des Finances ; rapports de suivi du Plan Triennal d'Investissement 2014--2016.
+\end{itemize}}
+
+\section{Expérience en Ingénierie de Données}
+
+\cventry{Févr 2026 -- Présent}{Ingénieur Logiciel (collaboration par projet)}{Tekkod LLC}{Télétravail}{}{Modernisation d'une application mobile et de sa chaîne de compilation (Java 17, Gradle) ; tableaux de bord Looker Studio avec recherche et filtrage. Aucun projet en cours.}
+
+\cventry{Mars 2021 -- Mai 2024}{Développeur Backend \& Ingénieur de Données}{Tekkod LLC}{Télétravail}{}{Pipelines ETL (Apache Beam) migrant des données MongoDB vers BigQuery ; administration de bases relationnelles en accès concurrent ; services REST sécurisés (FastAPI, JWT) documentés.}
+
+\cventry{Nov 2015 -- Mars 2021}{Consultant Logiciel \& Spécialiste Intégration de Données}{CassionSoft (Projet UNOPS)}{Haïti}{}{Intégration de données, services REST avec droits d'accès par rôle, validation par tests unitaires.}
+
+\section{Formation}
+\cvitem{2010--2014}{\textbf{Études Supérieures en Économie Appliquée} --- C.T.P.E.A (Centre de Techniques de Planification et d'Économie Appliquée), Port-au-Prince : cycle de quatre ans après le baccalauréat en économie et statistique appliquées. \textit{Scolarité complétée, attestation officielle disponible. Diplôme d'Études Supérieures en attente de la soutenance : mémoire remis à la direction du C.T.P.E.A pour révision.}}
+\cvitem{2009--2010}{Baccalauréat (Mention) --- Institution Saint-Louis de Gonzague, Port-au-Prince}
+\cvitem{Autoformation}{FlatIron School (Software Engineering), CodeWithMosh, Udemy}
+
+\section{Compétences Techniques}
+\cvitem{Langages}{\textbf{Python} (pandas, FastAPI, SQLAlchemy), \textbf{R} (RMarkdown, Quarto), \textbf{SQL} ; Java \textit{(bonne compréhension, sans pratique quotidienne)}}
+\cvitem{Bases}{MySQL, PostgreSQL, SQLite, MongoDB, BigQuery}
+\cvitem{Décisionnel}{\textbf{Excel (avancé)}, \textbf{Power BI}, \textbf{Tableau}, Looker Studio ; JasperReports \textit{(en apprentissage)}}
+\cvitem{Bureautique}{Word, PowerPoint, suite Google}
+\cvitem{Systèmes}{Git, Docker, AWS, Azure, Google Cloud}
+\cvitem{Langues}{Créole haïtien (maternel), français (maternel), anglais (courant)}
+
+\end{document}

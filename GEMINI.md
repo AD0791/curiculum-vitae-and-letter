@@ -53,7 +53,13 @@ mature but predates the local `credentials/` convention (see below) and remains 
 parts of the pattern, and `remoteleverage_data_analyst/` is a stub holding outputs only.
 `apa_consultation_pldl/` is the model for a third case, a **consulting pitch** with no advert: a
 tailored CV plus technical proposals written in Markdown, described under "Consulting proposals"
-below. The shape is:
+below. `brh_bic_analyste_donnees/` is the model for a fourth case, an **online form with no
+upload**. The form is the application, and the letter, CV and merged PDF wait for an invitation.
+There is no `emails.md`. `formulaire.md` holds the professional answers field by field, each within
+the field's `maxlength`; personal answers (civil status, salary, referees) go in the gitignored
+`formulaire.local.md`, because this repository is public. Count the form's job slots before writing
+the entries: this one takes the current post plus three. The user rereads every tab before sending.
+The shape is:
 
 | File | Role |
 |---|---|
