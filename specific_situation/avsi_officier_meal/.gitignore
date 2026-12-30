@@ -1,0 +1,6 @@
+# Les pièces d'identité et les diplômes ne doivent jamais être committés.
+credentials/*
+!credentials/README.md
+
+# Données personnelles du formulaire (salaire, état civil, contacts) : dépôt public.
+*.local*
